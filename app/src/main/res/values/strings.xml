@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">BIXBY</string>
+    <string name="wake_phrase">Hey Bixby</string>
+    <string name="notif_channel_id">bixby_wake_listener</string>
+    <string name="notif_channel_name">Hey Bixby Listener</string>
+    <string name="notif_channel_desc">Shows when BIXBY is actively listening locally for the Hey Bixby wake word.</string>
+    <string name="notif_title">BIXBY Microphone Guard Active</string>
+    <string name="notif_body_standby">Listening locally on-device for \"Hey Bixby\". No audio is streamed to cloud.</string>
+    <string name="notif_body_command">Listening for your voice command…</string>
+    <string name="notif_action_stop">Stop Listening</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_bixby_orb">BIXBY interactive voice orb</string>
+    <string name="cd_mic_button">Toggle voice listening</string>
+    <string name="cd_interrupt_button">Interrupt BIXBY</string>
+    <string name="cd_send_command">Send text command</string>
+</resources>

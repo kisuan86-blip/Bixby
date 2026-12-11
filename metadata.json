@@ -1,0 +1,6 @@
+{
+  "name": "BIXBY",
+  "description": "Native Android AI voice assistant with Hey Bixby on-device wake-word detection, Gemini AI & Gemini Live voice conversations, bilingual English/Hindi support, and Android device commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
